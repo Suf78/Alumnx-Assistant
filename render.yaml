@@ -1,0 +1,29 @@
+services:
+  - type: web
+    name: alumnx-assistant
+    runtime: python
+    plan: free
+    buildCommand: |
+      cd frontend && npm install && npm run build
+      cd ../backend && pip install -r requirements.txt
+    startCommand: cd backend && uvicorn app.main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /health
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.8
+      - key: NODE_VERSION
+        value: 22.12.0
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: GEMINI_BASE_URL
+        value: https://fde-talent-hunt-geminikeys.onrender.com
+      - key: GEMINI_MODEL
+        value: gemini-3.1-flash-lite
+      - key: DATABASE_URL
+        sync: false
+      - key: SESSION_SECRET
+        generateValue: true
+      - key: ADMIN_PASSCODE
+        sync: false
+      - key: ALUMNX_MCP_URL
+        sync: false

@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+python-multipart
+google-genai>=3.12,<4
+mcp>=2.3,<3
+sqlalchemy>=2
+psycopg[binary]
+pyyaml
+pydantic>=2
+pypdf
+python-docx
+pytest

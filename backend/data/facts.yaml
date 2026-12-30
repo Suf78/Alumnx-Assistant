@@ -1,0 +1,13 @@
+# Typed facts that can change or expire. Every `value` must appear verbatim in knowledge_base.md
+# (tests enforce this). `expires_at` marks the moment a time-bound fact stops being upcoming.
+- {id: fee.accelerator.standard,  label: "AI FDE Accelerator (Standard) fee",   value: "₹20,060"}
+- {id: fee.accelerator.placement, label: "Accelerator with Placement Support fee", value: "₹25,000"}
+- {id: fee.mentorship,            label: "Personalised AI Mentorship fee",      value: "₹1,25,000"}
+- {id: date.accelerator.run,      label: "Accelerator cohort dates",            value: "18 Jan to 26 Feb 2027", expires_at: "2027-01-18T21:00:00+05:30"}
+- {id: date.accelerator.demo,     label: "Accelerator demo day",                value: "27 Feb 2027",           expires_at: "2027-02-27T23:59:59+05:30"}
+- {id: date.hunt.start,           label: "FDE Talent Hunt start",               value: "28 Dec 2026",           expires_at: "2026-12-28T20:00:00+05:30"}
+- {id: date.hunt.deadline,        label: "FDE Talent Hunt submission deadline", value: "3 Jan 2027",            expires_at: "2027-01-03T23:59:59+05:30"}
+- {id: date.hunt.results,         label: "Intern announcement",                 value: "6 January",             expires_at: "2027-01-06T23:59:59+05:30"}
+- {id: limit.mentorship.cohort,   label: "Mentorship seats per cohort",         value: "5 leaders per cohort"}
+- {id: contact.email,             label: "Support email",                       value: "support@alumnx.com"}
+- {id: contact.phone,             label: "Phone / WhatsApp",                    value: "99490 14298"}
