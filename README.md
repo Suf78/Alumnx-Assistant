@@ -4,8 +4,9 @@ A WhatsApp-style AI agent for Alumnx AI Labs: grounded answers, resume-based job
 
 Built for the Alumnx FDE Talent Hunt.
 
-- **Local URL:** `http://127.0.0.1:8000` (Render blueprint ready in [render.yaml](render.yaml))
-- **Test login:** `testuser` / `testpass123`
+- **Live URL:** https://alumnx-assistant-42nl.onrender.com
+- **Test login (Chat `/chat`):** `judge_test` / `testpass123` (new names also register automatically)
+- **Admin Dashboard (`/admin`):** passcode `alumnx-judge-2026`
 
 ## Status
 | Part | State |
@@ -18,7 +19,7 @@ Built for the Alumnx FDE Talent Hunt.
 | Step 4: Third Tick fact editor, KB sync, notice approval, 20 s chat polling | Built, unit-tested, verified at 360 px locally |
 | Step 5: Gatecheck (`/whatif`), Demand Mirror, lazy 3D landing hero (`/`) | Built, unit-tested, verified at 360 px locally |
 | Eval (`eval/questions.jsonl`) | Run against live `gemini-3.1-flash-lite` + `gemini-embedding-001`: 25/25 answerable, 5/5 out-of-scope/injection refused (total cost `$0.0189`) |
-| Deployment | `render.yaml` ready; pending GitHub push and Render deploy |
+| Deployment | Deployed and verified live on Render at https://alumnx-assistant-42nl.onrender.com |
 
 ## 1. The Problem
 People exploring Alumnx ask about fees, dates, programs, and jobs in chat. Three things go wrong with a typical bot:
