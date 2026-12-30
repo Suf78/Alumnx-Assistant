@@ -835,11 +835,19 @@ button:focus-visible, input:focus-visible, textarea:focus-visible {
 }
 
 .hero-canvas {
-  background: var(--card);
-  border: 1px solid var(--border);
-  border-radius: 20px;
-  box-shadow: var(--shadow);
-  overflow: hidden;
+  background: radial-gradient(circle at 55% 50%, rgba(220, 235, 227, 0.55) 0%, rgba(246, 242, 234, 0) 72%);
+  overflow: visible;
+}
+
+.tick-canvas-wrap {
+  height: min(52vh, 420px);
+  width: 100%;
+}
+
+@media (max-width: 767px) {
+  .tick-canvas-wrap {
+    height: 260px;
+  }
 }
 
 .hero-fallback {
